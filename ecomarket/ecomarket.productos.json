@@ -1,0 +1,121 @@
+[{
+  "_id": {
+    "$oid": "68d59c2d9541f25a5f1cf080"
+  },
+  "id": 1,
+  "name": "Aceite",
+  "price": 3000,
+  "supplier": {
+    "name": "proveedor c",
+    "number": 12239379,
+    "web": "http/askdlkf/saslkdf",
+    "address": "Cra 6 #4-12"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d59f6e9541f25a5f1cf099"
+  },
+  "id": 2,
+  "name": "Arroz",
+  "price": 2300,
+  "supplier": {
+    "name": "proveedor a",
+    "number": 312454364,
+    "email": "prov_a@example.com",
+    "address": "Cll 12 #3"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d59fcb9541f25a5f1cf09b"
+  },
+  "id": 3,
+  "name": "Atun",
+  "price": 1500,
+  "supplier": {
+    "name": "proveedor b",
+    "number": 135314615,
+    "address": "Cra 20 #9A-32"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b2a59541f25a5f1cf09e"
+  },
+  "id": 4,
+  "name": "Pasta",
+  "price": 1800,
+  "supplier": {
+    "name": "proveedor d",
+    "number": 461874851
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b3259541f25a5f1cf0a0"
+  },
+  "id": 5,
+  "name": "Cereal",
+  "price": 7000,
+  "supplier": {
+    "name": "proveedor e",
+    "number": 135314615,
+    "address": "Cra 17 #3-22",
+    "email": "prov_e@example.com"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b3ab9541f25a5f1cf0a2"
+  },
+  "id": 6,
+  "name": "ColorRey",
+  "price": 800,
+  "supplier": {
+    "name": "proveedor f",
+    "number": 135314615,
+    "address": "Cra 4 #9",
+    "email": "prov_f@example.com",
+    "web": "http/asfsf/asfsf"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b43b9541f25a5f1cf0a4"
+  },
+  "id": 7,
+  "name": "Leche",
+  "price": 6600,
+  "supplier": {
+    "name": "proveedor g",
+    "number": 135314615,
+    "address": "Cra 5 #1-22"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b4ad9541f25a5f1cf0a6"
+  },
+  "id": 8,
+  "name": "Chocolate",
+  "price": 4000,
+  "supplier": {
+    "name": "proveedor h",
+    "number": 375379183
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b5039541f25a5f1cf0a8"
+  },
+  "id": 9,
+  "name": "Huevos",
+  "price": 6000,
+  "supplier": {
+    "name": "proveedor i",
+    "number": 12239379,
+    "web": "http/aaaa/saslkdf",
+    "address": "Cra 9 #7A-34"
+  }
+}]
